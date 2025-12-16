@@ -1,0 +1,20 @@
+/upload
+/bitrix/
+
+/urlrewrite.php
+
+*.download
+*.log
+!*.log/
+*.log.old
+!*.log.old/
+*.lock
+!*.lock/
+*.txt
+!*.txt/
+*.gz
+!*.gz/
+
+# IDE directories
+.idea
+.vscode
